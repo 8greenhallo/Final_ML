@@ -65,9 +65,9 @@ Each model is trained and evaluated on financial data, and their predictive capa
 ## 📚 Contributors
 | Name               | Role                  |
 |--------------------|----------------------|
-| **Le Dang Nguyen** | FFNN, Documentation, Planing |
-| **Vo Gia Huy**    | RNN, Data Collection, Running Experiments |
-| **Vu Ngoc Tra My** | LSTM, Data Analysis, Result Visualization |
+| **Le Dang Nguyen** | FFNN, WaveNet, Documentation, Planing |
+| **Vo Gia Huy**    | RNN, WaveNet, Data Collection, Running Experiments |
+| **Vu Ngoc Tra My** | LSTM, ConvLSTM, Data Analysis, Result Visualization |
 
 ### 1️⃣ Feedforward Neural Network (FFNN)
 
